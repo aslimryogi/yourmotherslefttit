@@ -16,18 +16,43 @@
       height: 100%;
       overflow: hidden;
       background-color: #000;
+      position: relative;
     }
 
-    img {
+    .bg-image {
       display: block;
       width: 100vw;
       height: 100vh;
       object-fit: cover;
       object-position: center;
     }
+
+    .insta-link {
+      position: fixed;
+      top: 12%;
+      right: 12%;
+      z-index: 10;
+      display: inline-block;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .insta-link:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+    .insta-link img {
+      display: block;
+      width: 50%;
+      height: auto;
+    }
   </style>
 </head>
 <body>
-  <img src="yourmotherslefttit.jpg" alt="Full Screen Image">
+  <img class="bg-image" src="yourmotherslefttit.jpg" alt="Full Screen Image">
+
+  <a class="insta-link" href="https://www.instagram.com/yourmotherslefttit_/" target="_blank" rel="noopener noreferrer">
+    <img src="insta.jpg" alt="Instagram @yourmotherslefttit_">
+  </a>
 </body>
 </html>
